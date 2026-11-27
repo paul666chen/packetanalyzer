@@ -11,9 +11,9 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT.parent))
 
-from packet_analyzer.core import (
-    linklayer,  # noqa: E402
-    wpcap,  # noqa: E402
+from packet_analyzer.core import (  # noqa: E402 - 需先 insert sys.path
+    linklayer,
+    wpcap,
 )
 
 
